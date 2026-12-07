@@ -15,6 +15,7 @@
 - [Orgelia](https://orgelia.com/) helps adults discover and compare pleasure products across shops.
 - [Before You Trust](https://www.beforeyoutrust.org/) is a public-web research project that presents findings alongside their sources.
 - [Rehomeo](https://rehomeo.ch/de/) shares German-language guidance on reusing furniture.
+- [Swiss Pet Cremation](https://swisspetcremation.ch/) offers information and referrals for pet cremation in Switzerland.
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
