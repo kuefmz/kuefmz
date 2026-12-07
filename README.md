@@ -9,6 +9,13 @@
 
 
 
+## Selected projects
+
+- [Websiteli](https://websiteli.ch/en/) builds websites and automation for small businesses.
+- [Orgelia](https://orgelia.com/) helps adults discover and compare pleasure products across shops.
+- [Before You Trust](https://www.beforeyoutrust.org/) is a public-web research project that presents findings alongside their sources.
+- [Rehomeo](https://rehomeo.ch/de/) shares German-language guidance on reusing furniture.
+
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://www.linkedin.com/in/jenifer-tabita-ciuciu-kiss/" title="LinkedIn Profile" target="_blank">
